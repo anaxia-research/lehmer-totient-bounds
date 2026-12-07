@@ -1,0 +1,5 @@
+name = "LehmerTotientBounds"
+defaultTargets = ["LehmerTotientBounds"]
+
+[[lean_lib]]
+name = "LehmerTotientBounds"
