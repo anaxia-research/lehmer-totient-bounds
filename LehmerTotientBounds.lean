@@ -1,2 +1,3 @@
 import LehmerTotientBounds.Arithmetic
 import LehmerTotientBounds.Ideals
+import LehmerTotientBounds.SizeBound

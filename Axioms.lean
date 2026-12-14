@@ -1,5 +1,6 @@
 import LehmerTotientBounds
 open LehmerTotientBounds
+open LehmerTotientBounds.SizeBound
 #print axioms six_primes_below_two
 #print axioms seven_primes_totient
 #print axioms five_primes_mod3_below_three
@@ -18,3 +19,12 @@ open LehmerTotientBounds
 #print axioms char_two_companion_check
 #print axioms one_prime_lehmer_check
 #print axioms doubling
+#print axioms rho_lb_24000
+#print axioms rho_lb_24001
+#print axioms rho_lb_24002
+#print axioms rho_lb_24003
+#print axioms rho_i0_large
+#print axioms term_24000
+#print axioms term_24001
+#print axioms term_24002
+#print axioms term_last
