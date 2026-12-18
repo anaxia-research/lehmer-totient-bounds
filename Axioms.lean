@@ -28,3 +28,14 @@ open LehmerTotientBounds.SizeBound
 #print axioms term_24001
 #print axioms term_24002
 #print axioms term_last
+#print axioms nstar_value
+#print axioms nstar_totient
+#print axioms nstar_balance
+#print axioms nstar_above_two
+#print axioms stamp_odd
+#print axioms nstar_primes
+#print axioms nstar_independent
+#print axioms nine_primes_room
+#print axioms ten_primes_below_two
+#print axioms nine_primes_value
+#print axioms companion_thirty_five

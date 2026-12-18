@@ -1,13 +1,16 @@
 # lehmer-totient-bounds
 
 Lean 4 formalization accompanying the paper
-*Lehmer's Totient Problem for Integers and Ideals* by Deep Bhattacharjee, Ushashi Bhattacharya and Catherine Demetriades.
+*Proof of Lehmer's Totient Problem in Positive Characteristic, with Prime-Factor Bounds for Integers*
+by Deep Bhattacharjee, Ushashi Bhattacharya and Catherine Demetriades (Preprints 202612.1563, version 2,
+18 December 2026; version 1 was titled *Lehmer's Totient Problem for Integers and Ideals*).
 
 A composite `n` with `φ(n) ∣ n - 1` would be odd, squarefree, and its prime factors would form an
 independent set of primes (none divides another minus one). The paper proves that such an `n` has more
 than `10^10` prime factors when `3 ∣ n`, and at least `24001` when `(n-1)/φ(n) ≥ 3`, with the same
-bounds for `φ(n) ∣ n + 1`, and it treats the analogous problem for ideals of Dedekind domains.
-The files below check the exact arithmetic used in those proofs.
+bounds for `φ(n) ∣ n + 1`. For ideals of Dedekind domains it bounds the solutions uniformly and
+classifies them completely in every positive characteristic. The files below check the exact arithmetic
+used in those proofs.
 
 | Lean theorem | Content |
 |---|---|
@@ -22,6 +25,10 @@ The files below check the exact arithmetic used in those proofs.
 | `doubling` | `A_1 ≤ T` and `A_{j+1} ≤ T A_j^2` give `A_j ≤ T^(2^j - 1)`: the uniform norm bound |
 | `rho_lb_24000` … `rho_lb_24003`, `rho_i0_large` | integer lower bounds `w_i` with `(w_i - 1)^i < 2^(2^(i-23981))` for the size bound with `J = 24000` |
 | `term_24000` … `term_24002`, `term_last` | `R_23981 < 3`: each term of the maximum, times `2.999999`, is below `3`, so `n < 2^(2^(k-23981))` when `(n-1)/φ(n) ≥ 3` |
+| `nstar_value`, `nstar_totient`, `nstar_balance`, `nstar_above_two`, `stamp_odd` | the minimiser `n_* = 5·7·13·17·19·23·37·59·67·83·199 = 8165851206682715` has `φ(n_*) = 4082828417040384` and balance `n_* - 2φ(n_*) = 194372601947`, the stamp of the remaining case up to fourteen prime factors (odd, and positive: `n_*/φ(n_*) > 2`) |
+| `nstar_primes`, `nstar_independent` | the eleven factors of `n_*` are prime and form an independent set |
+| `nine_primes_room`, `nine_primes_value`, `ten_primes_below_two` | the products of `p/(p-1)` over the first nine and ten factors stay below `2` (`1.96602…`, `1.98999…`), and the first nine multiply to `494390700895` |
+| `companion_thirty_five` | the companion balance `2φ(35) - 35 = 13` |
 
 Build with `lake build`; `lake env lean Axioms.lean` prints the axioms of every theorem
 (only `propext` and `Quot.sound`; several theorems use no axioms at all).
