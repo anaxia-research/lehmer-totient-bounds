@@ -15,8 +15,8 @@ classifies them completely in every positive characteristic. In the remaining ca
 solution has `k ≥ 16` prime factors and `10^48 < n < 2^(2^k)`. Bhattacharjee's K-deformed ladder writes a
 solution as `k` steps `p/(p-1)` climbing to `2n/(n-1)`, with one window for every rung and every `k`, and
 closes exactly at a solution; every solution lies in one of `82` windows, each closed below an explicit
-number of prime factors. For sixteen prime factors, blocks `18`–`90` of the search are sealed, and the
-twelve smallest primes form one of `354` explicit sets beginning with `5, 7, 13, 17, 19, 23, 37, 59`; the
+number of prime factors. For sixteen prime factors, blocks `18`–`105` of the search are sealed, and the
+twelve smallest primes form one of `303` explicit sets beginning with `5, 7, 13, 17, 19, 23, 37, 59`; the
 programs, logs and certificates are in the paper's Supplementary Files. The files below check the exact
 arithmetic used in the proofs.
 
