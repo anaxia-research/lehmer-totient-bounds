@@ -1,0 +1,4437 @@
+{
+ "paper": "Lehmer's Totient Problem and Its Closure Ladder",
+ "sources": [
+  "main.tex"
+ ],
+ "counts": {
+  "nodes": 222,
+  "edges": 510,
+  "dag_edges": 504,
+  "cited_works": 30,
+  "cite_edges": 43,
+  "conditional_nodes": 1,
+  "trunk": 14,
+  "closure_points": 31
+ },
+ "nodes": [
+  {
+   "label": "cor:charp",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.44377,
+   "y": 0.89329
+  },
+  {
+   "label": "cor:count",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.07281,
+   "y": 0.32674
+  },
+  {
+   "label": "cor:gear",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.07609,
+   "y": 0.67751
+  },
+  {
+   "label": "cor:indep",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.24962
+  },
+  {
+   "label": "cor:ladder",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.56115
+  },
+  {
+   "label": "cor:last",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.07539,
+   "y": 0.15439
+  },
+  {
+   "label": "cor:linkpar",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.23788,
+   "y": 0.89046
+  },
+  {
+   "label": "cor:prefixcomp",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.06395,
+   "y": 0.16447
+  },
+  {
+   "label": "def:ladder",
+   "kind": "definition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.38791,
+   "y": 0.4601
+  },
+  {
+   "label": "def:law",
+   "kind": "definition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.24904,
+   "y": 0.15625
+  },
+  {
+   "label": "def:stamp",
+   "kind": "definition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.39818,
+   "y": 0.87412
+  },
+  {
+   "label": "l59:lem:und",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.24123,
+   "y": 0.44046
+  },
+  {
+   "label": "l59:rem:left",
+   "kind": "remark",
+   "title": "What is left of the branch",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.06232,
+   "y": 0.54534
+  },
+  {
+   "label": "l59:thm:seal",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.07405,
+   "y": 0.48788
+  },
+  {
+   "label": "l59:thm:seal2",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.05266,
+   "y": 0.55176
+  },
+  {
+   "label": "l59:thm:seal3",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.49885
+  },
+  {
+   "label": "lbr:lem:dyadic",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.23546,
+   "y": 0.75495
+  },
+  {
+   "label": "lc:cor:sixteen",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.06518,
+   "y": 0.40366
+  },
+  {
+   "label": "lc:cor:step",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.05621,
+   "y": 0.48727
+  },
+  {
+   "label": "lc:def:sig",
+   "kind": "definition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.24468,
+   "y": 0.5276
+  },
+  {
+   "label": "lc:lem:gear",
+   "kind": "lemma",
+   "title": "Bhattacharjee's gear at every prime",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.06519,
+   "y": 0.16678
+  },
+  {
+   "label": "lc:lem:pair",
+   "kind": "lemma",
+   "title": "Pair identity for any two prime factors",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.07172,
+   "y": 0.92329
+  },
+  {
+   "label": "lc:lem:parity",
+   "kind": "lemma",
+   "title": "Parity of the linking matrix",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.05121,
+   "y": 0.88766
+  },
+  {
+   "label": "lc:lem:round",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.1383,
+   "y": 0.48003
+  },
+  {
+   "label": "lc:lem:sig",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.06641,
+   "y": 0.89383
+  },
+  {
+   "label": "lc:prop:law",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.07325,
+   "y": 0.13482
+  },
+  {
+   "label": "lc:prop:least29",
+   "kind": "proposition",
+   "title": "The window of least prime at least $29$",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.21004,
+   "y": 0.80669
+  },
+  {
+   "label": "lc:rem:control",
+   "kind": "remark",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.23427,
+   "y": 0.79322
+  },
+  {
+   "label": "lc:rem:residual",
+   "kind": "remark",
+   "title": "What the residual needs",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.07736,
+   "y": 0.51058
+  },
+  {
+   "label": "lc:rem:spoof",
+   "kind": "remark",
+   "title": "Spoofs",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.05661,
+   "y": 0.63985
+  },
+  {
+   "label": "lc:thm:cover",
+   "kind": "theorem",
+   "title": "Bhattacharjee's Lehmer covering theorem",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.935
+  },
+  {
+   "label": "lc:thm:edge",
+   "kind": "theorem",
+   "title": "Sealed window edges",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.05502,
+   "y": 0.6373
+  },
+  {
+   "label": "lc:thm:sig",
+   "kind": "theorem",
+   "title": "Signature thresholds",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.05731,
+   "y": 0.887
+  },
+  {
+   "label": "lcm:cor:shape",
+   "kind": "corollary",
+   "title": "Companion shapes",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.18879,
+   "y": 0.60054
+  },
+  {
+   "label": "lcm:def:win",
+   "kind": "definition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.42014,
+   "y": 0.353
+  },
+  {
+   "label": "lcm:lem:basic",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.05219,
+   "y": 0.17273
+  },
+  {
+   "label": "lcm:lem:listing",
+   "kind": "lemma",
+   "title": "Listing for the companion",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.176,
+   "y": 0.5262
+  },
+  {
+   "label": "lcm:lem:margin",
+   "kind": "lemma",
+   "title": "Certified margin",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.19141,
+   "y": 0.40522
+  },
+  {
+   "label": "lcm:lem:pair",
+   "kind": "lemma",
+   "title": "Bhattacharjee's companion gear and pair identity",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.31919,
+   "y": 0.36473
+  },
+  {
+   "label": "lcm:lem:parity",
+   "kind": "lemma",
+   "title": "Parity for the companion",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.1581,
+   "y": 0.76987
+  },
+  {
+   "label": "lcm:rem:three",
+   "kind": "remark",
+   "title": "The case $3\\mid n$",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.25724,
+   "y": 0.40458
+  },
+  {
+   "label": "lcm:thm:edge",
+   "kind": "theorem",
+   "title": "Bhattacharjee's companion sealed edges",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.23288,
+   "y": 0.47634
+  },
+  {
+   "label": "lcm:thm:sig",
+   "kind": "theorem",
+   "title": "Bhattacharjee's companion thresholds",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.17126,
+   "y": 0.77366
+  },
+  {
+   "label": "lcm:thm:win",
+   "kind": "theorem",
+   "title": "Companion window searches",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.24904,
+   "y": 0.559
+  },
+  {
+   "label": "lco:bigq",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.46805,
+   "y": 0.8728
+  },
+  {
+   "label": "lco:compfq",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.45728,
+   "y": 0.93225
+  },
+  {
+   "label": "lco:gom",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.42841,
+   "y": 0.62503
+  },
+  {
+   "label": "lco:jiqin",
+   "kind": "corollary",
+   "title": "Ji and Qin \\cite{JiQin17}",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.36967,
+   "y": 0.39526
+  },
+  {
+   "label": "lco:nonorm2",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.37994,
+   "y": 0.33255
+  },
+  {
+   "label": "lco:size",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.36689,
+   "y": 0.77609
+  },
+  {
+   "label": "le123:lem:range",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.2087,
+   "y": 0.30645
+  },
+  {
+   "label": "le123:lem:skip",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.22956,
+   "y": 0.3589
+  },
+  {
+   "label": "le123:rem:checks",
+   "kind": "remark",
+   "title": "Program and checks",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.21501,
+   "y": 0.54112
+  },
+  {
+   "label": "le123:rem:left",
+   "kind": "remark",
+   "title": "The branch $S_0,37,67$ is complete",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.20821,
+   "y": 0.29836
+  },
+  {
+   "label": "le123:thm:E1",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.07347,
+   "y": 0.40944
+  },
+  {
+   "label": "le123:thm:E2",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.06884,
+   "y": 0.40178
+  },
+  {
+   "label": "le123:thm:E3",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.07464,
+   "y": 0.44263
+  },
+  {
+   "label": "le40:lem:leaf",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.22175,
+   "y": 0.39439
+  },
+  {
+   "label": "le40:lem:split",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.21124,
+   "y": 0.35042
+  },
+  {
+   "label": "le40:rem:checks",
+   "kind": "remark",
+   "title": "Arithmetic and checks",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.20899,
+   "y": 0.53703
+  },
+  {
+   "label": "le40:rem:partial",
+   "kind": "remark",
+   "title": "The three remaining beginnings",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.24405,
+   "y": 0.46507
+  },
+  {
+   "label": "le40:thm:forty",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.06596,
+   "y": 0.46681
+  },
+  {
+   "label": "le:exhaustive",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.35206,
+   "y": 0.63638
+  },
+  {
+   "label": "le:lock",
+   "kind": "lemma",
+   "title": "Bhattacharjee's cofactor lock",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.33644,
+   "y": 0.15822
+  },
+  {
+   "label": "lem:Cj",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.38431,
+   "y": 0.272
+  },
+  {
+   "label": "lem:LP",
+   "kind": "lemma",
+   "title": "{Luca and Pomerance \\cite[Lemma~2 and Proposition~2]{LP11}}",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.42559,
+   "y": 0.49211
+  },
+  {
+   "label": "lem:basic",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.125
+  },
+  {
+   "label": "lem:bb",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.20556,
+   "y": 0.58156
+  },
+  {
+   "label": "lem:cutoff",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.43684,
+   "y": 0.5613
+  },
+  {
+   "label": "lem:divisor",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.397,
+   "y": 0.20221
+  },
+  {
+   "label": "lem:dyadic",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.37501,
+   "y": 0.54768
+  },
+  {
+   "label": "lem:ibasic",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.36387,
+   "y": 0.83771
+  },
+  {
+   "label": "lem:mod3",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.2181,
+   "y": 0.26008
+  },
+  {
+   "label": "lem:mtwo",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.07503,
+   "y": 0.7522
+  },
+  {
+   "label": "lem:rankin",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.40919,
+   "y": 0.25785
+  },
+  {
+   "label": "lem:stampred",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.305,
+   "y": 0.52777
+  },
+  {
+   "label": "lem:three",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.18731
+  },
+  {
+   "label": "lhd:cor:swap",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.24853,
+   "y": 0.75561
+  },
+  {
+   "label": "lhd:pair",
+   "kind": "lemma",
+   "title": "the pairing identity",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.26517,
+   "y": 0.71505
+  },
+  {
+   "label": "lhd:prop:cf",
+   "kind": "proposition",
+   "title": "continued fractions",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.34155,
+   "y": 0.77727
+  },
+  {
+   "label": "lhd:prop:korselt",
+   "kind": "proposition",
+   "title": "Korselt structure",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.41859,
+   "y": 0.78684
+  },
+  {
+   "label": "lhd:prop:lock",
+   "kind": "proposition",
+   "title": "the locks two levels up",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.17432,
+   "y": 0.60753
+  },
+  {
+   "label": "lhd:prop:real",
+   "kind": "proposition",
+   "title": "the projection to $r$",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.17492,
+   "y": 0.33546
+  },
+  {
+   "label": "lhd:rem:density",
+   "kind": "remark",
+   "title": "density",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.27207,
+   "y": 0.28829
+  },
+  {
+   "label": "lhd:rem:mitm",
+   "kind": "remark",
+   "title": "meet in the middle",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.17214,
+   "y": 0.65042
+  },
+  {
+   "label": "lj:cor:sixteen",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.43654
+  },
+  {
+   "label": "lj:def:search",
+   "kind": "definition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.19755,
+   "y": 0.61349
+  },
+  {
+   "label": "lj:exh",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.07248,
+   "y": 0.53391
+  },
+  {
+   "label": "lj:fixedK",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.35391,
+   "y": 0.38484
+  },
+  {
+   "label": "lj:lem:sieve",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.20892,
+   "y": 0.57739
+  },
+  {
+   "label": "lj:lem:und",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.25605,
+   "y": 0.41036
+  },
+  {
+   "label": "lj:param",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.19084,
+   "y": 0.5353
+  },
+  {
+   "label": "lj:rem:cost:param",
+   "kind": "remark",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.22198,
+   "y": 0.41662
+  },
+  {
+   "label": "lj:rem:lenstra",
+   "kind": "remark",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.23007,
+   "y": 0.63403
+  },
+  {
+   "label": "lj:rem:speed",
+   "kind": "remark",
+   "title": "Measured speed",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.20412,
+   "y": 0.36766
+  },
+  {
+   "label": "lj:rem:tail",
+   "kind": "remark",
+   "title": "The cost of the degenerate tail",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.06001,
+   "y": 0.46116
+  },
+  {
+   "label": "lj:sym",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.22845,
+   "y": 0.42164
+  },
+  {
+   "label": "lj:thm:seal",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.0728,
+   "y": 0.43823
+  },
+  {
+   "label": "lm:cor:rigid",
+   "kind": "corollary",
+   "title": "No doubling for the Lehmer sign",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.14347,
+   "y": 0.66946
+  },
+  {
+   "label": "lm:cor:search",
+   "kind": "corollary",
+   "title": "What one search gives for both signs",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.24363,
+   "y": 0.81668
+  },
+  {
+   "label": "lm:def:cube",
+   "kind": "definition",
+   "title": "Bhattacharjee's sign cube",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.40651,
+   "y": 0.54514
+  },
+  {
+   "label": "lm:lem:cells",
+   "kind": "lemma",
+   "title": "Every cell is inhabited by candidates",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.40582,
+   "y": 0.28831
+  },
+  {
+   "label": "lm:lem:div",
+   "kind": "lemma",
+   "title": "Bhattacharjee's divisor rule",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.18759,
+   "y": 0.53521
+  },
+  {
+   "label": "lm:lem:prod",
+   "kind": "lemma",
+   "title": "Product rule",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.2359,
+   "y": 0.59976
+  },
+  {
+   "label": "lm:lem:three",
+   "kind": "lemma",
+   "title": "Targets divisible by $3$",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.37849,
+   "y": 0.75852
+  },
+  {
+   "label": "lm:prop:asym",
+   "kind": "proposition",
+   "title": "Asymmetry of the mirror",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.07756,
+   "y": 0.87052
+  },
+  {
+   "label": "lm:prop:cube",
+   "kind": "proposition",
+   "title": "The mirror on the cube",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.33697,
+   "y": 0.86372
+  },
+  {
+   "label": "lm:prop:forms",
+   "kind": "proposition",
+   "title": "Mirror forms",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.23003,
+   "y": 0.87078
+  },
+  {
+   "label": "lm:prop:mono",
+   "kind": "proposition",
+   "title": "Monotone thresholds",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.38527,
+   "y": 0.47054
+  },
+  {
+   "label": "lm:prop:neigh",
+   "kind": "proposition",
+   "title": "Neighbouring targets share nothing at the last pair",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.31841,
+   "y": 0.64359
+  },
+  {
+   "label": "lm:prop:nomono",
+   "kind": "proposition",
+   "title": "No monotonicity in the target",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.2215,
+   "y": 0.7718
+  },
+  {
+   "label": "lm:rem:fermat",
+   "kind": "remark",
+   "title": "The repeating square lives on the companion side",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.22943,
+   "y": 0.77152
+  },
+  {
+   "label": "lm:rem:onesided",
+   "kind": "remark",
+   "title": "The covering theorem is one-sided",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.07057,
+   "y": 0.93136
+  },
+  {
+   "label": "lm:thm:link",
+   "kind": "theorem",
+   "title": "The mirror on the linking matrix",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.19044,
+   "y": 0.77371
+  },
+  {
+   "label": "lm:thm:sep",
+   "kind": "theorem",
+   "title": "Bhattacharjee's mirror separation",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.20436,
+   "y": 0.72128
+  },
+  {
+   "label": "lo:exhaustive",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.22657,
+   "y": 0.58429
+  },
+  {
+   "label": "lo:leafregimes",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.24155,
+   "y": 0.47586
+  },
+  {
+   "label": "lo:recheck",
+   "kind": "remark",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.25124,
+   "y": 0.48919
+  },
+  {
+   "label": "lo:regimes",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.25181,
+   "y": 0.53659
+  },
+  {
+   "label": "lq:exhaustive",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.23131,
+   "y": 0.30243
+  },
+  {
+   "label": "lq:leaf",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.07765,
+   "y": 0.48873
+  },
+  {
+   "label": "lq:rem:limits",
+   "kind": "remark",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.14906,
+   "y": 0.66831
+  },
+  {
+   "label": "lq:size",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.25202,
+   "y": 0.51256
+  },
+  {
+   "label": "lq:skip",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.3214,
+   "y": 0.27861
+  },
+  {
+   "label": "lq:walk",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.22243,
+   "y": 0.15423
+  },
+  {
+   "label": "lq:window",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.22259,
+   "y": 0.209
+  },
+  {
+   "label": "ls:def:relax",
+   "kind": "definition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.24734,
+   "y": 0.73482
+  },
+  {
+   "label": "ls:lem:auto",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.28081,
+   "y": 0.26175
+  },
+  {
+   "label": "ls:lem:walk",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.24289,
+   "y": 0.6806
+  },
+  {
+   "label": "ls:lem:window",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.35309,
+   "y": 0.44168
+  },
+  {
+   "label": "ls:prop:exh",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.22416,
+   "y": 0.46336
+  },
+  {
+   "label": "ls:prop:lenstra",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.08084,
+   "y": 0.68532
+  },
+  {
+   "label": "ls:rem:MS",
+   "kind": "remark",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.20474,
+   "y": 0.36344
+  },
+  {
+   "label": "ls:rem:heur",
+   "kind": "remark",
+   "title": "A heuristic count, not used in any proof",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.28821,
+   "y": 0.42154
+  },
+  {
+   "label": "ls:rem:residual",
+   "kind": "remark",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.07879,
+   "y": 0.9312
+  },
+  {
+   "label": "ls:thm:relax",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.15833,
+   "y": 0.48875
+  },
+  {
+   "label": "lsl:cor:shape",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.20291,
+   "y": 0.82728
+  },
+  {
+   "label": "lsl:cor:sixteen",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.21526,
+   "y": 0.87113
+  },
+  {
+   "label": "lsl:def:search",
+   "kind": "definition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.20531,
+   "y": 0.61577
+  },
+  {
+   "label": "lsl:lem:exh",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.07006,
+   "y": 0.14214
+  },
+  {
+   "label": "lsl:rem:degenerate",
+   "kind": "remark",
+   "title": "Near-degenerate beginnings and the size of the slice $\\omega(n)=16$",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.07135,
+   "y": 0.38933
+  },
+  {
+   "label": "lsl:thm:seal",
+   "kind": "theorem",
+   "title": "Sealed slices",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.06199,
+   "y": 0.90358
+  },
+  {
+   "label": "lsq:cong",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.35622,
+   "y": 0.15307
+  },
+  {
+   "label": "lsq:cor:nosieve",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.24532,
+   "y": 0.26042
+  },
+  {
+   "label": "lsq:prop:shells",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.25911,
+   "y": 0.47562
+  },
+  {
+   "label": "lsq:prop:size",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.24517,
+   "y": 0.51677
+  },
+  {
+   "label": "lsq:rem:verdict",
+   "kind": "remark",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.19083,
+   "y": 0.32529
+  },
+  {
+   "label": "lsq:sym",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.2654,
+   "y": 0.22347
+  },
+  {
+   "label": "lsq:thm:local",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.29326,
+   "y": 0.25637
+  },
+  {
+   "label": "lt:cor:shape",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.18323,
+   "y": 0.80184
+  },
+  {
+   "label": "lt:def:search",
+   "kind": "definition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.46896,
+   "y": 0.44988
+  },
+  {
+   "label": "lt:lem:exh",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.13472,
+   "y": 0.72841
+  },
+  {
+   "label": "lt:rem:limits",
+   "kind": "remark",
+   "title": "Where the three-prime window searches stop",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.24233,
+   "y": 0.39776
+  },
+  {
+   "label": "lt:thm:seal",
+   "kind": "theorem",
+   "title": "Further sealed slices",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.04195,
+   "y": 0.8681
+  },
+  {
+   "label": "lu:lem:floor",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.41376,
+   "y": 0.6649
+  },
+  {
+   "label": "lu:lem:major",
+   "kind": "lemma",
+   "title": "Majorization",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.22319,
+   "y": 0.55197
+  },
+  {
+   "label": "lu:lem:mono",
+   "kind": "lemma",
+   "title": "Monotonicity of the potential",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.44403,
+   "y": 0.69003
+  },
+  {
+   "label": "lu:lem:prod",
+   "kind": "lemma",
+   "title": "Product lemma",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.19358,
+   "y": 0.61765
+  },
+  {
+   "label": "lu:lem:prune",
+   "kind": "lemma",
+   "title": "Prune",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.20911,
+   "y": 0.85521
+  },
+  {
+   "label": "lu:prop:search",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.1514,
+   "y": 0.7537
+  },
+  {
+   "label": "lu:prop:windows",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.25242,
+   "y": 0.51402
+  },
+  {
+   "label": "lu:rem:sharp",
+   "kind": "remark",
+   "title": "Sharpness",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.11434,
+   "y": 0.73571
+  },
+  {
+   "label": "lu:thm:slice",
+   "kind": "theorem",
+   "title": "Certified slice bound",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.04425,
+   "y": 0.86837
+  },
+  {
+   "label": "lu:thm:upper",
+   "kind": "theorem",
+   "title": "Upper bound",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.06513,
+   "y": 0.91024
+  },
+  {
+   "label": "lw:cor:windows",
+   "kind": "corollary",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.05323,
+   "y": 0.48575
+  },
+  {
+   "label": "lw:def:search",
+   "kind": "definition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.30849,
+   "y": 0.67187
+  },
+  {
+   "label": "lw:lem:count",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.21575,
+   "y": 0.46949
+  },
+  {
+   "label": "lw:lem:exh",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.22182,
+   "y": 0.62355
+  },
+  {
+   "label": "lw:rem:cost",
+   "kind": "remark",
+   "title": "Measured cost",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.21069,
+   "y": 0.39189
+  },
+  {
+   "label": "lw:thm:67",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.06249,
+   "y": 0.46833
+  },
+  {
+   "label": "lw:thm:tails",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.06699,
+   "y": 0.91511
+  },
+  {
+   "label": "lz2:cost",
+   "kind": "remark",
+   "title": "Cost",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.45305,
+   "y": 0.54975
+  },
+  {
+   "label": "lz3:cost",
+   "kind": "remark",
+   "title": "Cost",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.41816,
+   "y": 0.87705
+  },
+  {
+   "label": "lz:batch",
+   "kind": "lemma",
+   "title": "Bhattacharjee's batched lock",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.30402,
+   "y": 0.3125
+  },
+  {
+   "label": "lz:cost",
+   "kind": "remark",
+   "title": "Cost",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.22508,
+   "y": 0.31046
+  },
+  {
+   "label": "lz:euler",
+   "kind": "lemma",
+   "title": "Euler filter",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.35956,
+   "y": 0.27723
+  },
+  {
+   "label": "lz:exhaustive",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.21335,
+   "y": 0.38405
+  },
+  {
+   "label": "lz:gallop",
+   "kind": "lemma",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.32257,
+   "y": 0.34108
+  },
+  {
+   "label": "prop:balance",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.07317,
+   "y": 0.69907
+  },
+  {
+   "label": "prop:euler",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.05264,
+   "y": 0.17397
+  },
+  {
+   "label": "prop:family",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.43868,
+   "y": 0.71994
+  },
+  {
+   "label": "prop:indep",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0706,
+   "y": 0.26737
+  },
+  {
+   "label": "prop:pd",
+   "kind": "proposition",
+   "title": "{announced in \\cite[Theorem~1.1]{OAIpd}; assumed in Theorem~\\ref{thm:carm}}",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.44289,
+   "y": 0.17815
+  },
+  {
+   "label": "prop:step",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.41661,
+   "y": 0.17218
+  },
+  {
+   "label": "prop:tower",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.24209,
+   "y": 0.59249
+  },
+  {
+   "label": "prop:unbounded",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.05849,
+   "y": 0.42449
+  },
+  {
+   "label": "prop:walk",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.68577
+  },
+  {
+   "label": "prop:window",
+   "kind": "proposition",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.06533,
+   "y": 0.71442
+  },
+  {
+   "label": "rem:countlit",
+   "kind": "remark",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.22027,
+   "y": 0.55102
+  },
+  {
+   "label": "rem:norman",
+   "kind": "remark",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.46487,
+   "y": 0.21879
+  },
+  {
+   "label": "rem:remaining",
+   "kind": "remark",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.37423
+  },
+  {
+   "label": "thm:agp",
+   "kind": "theorem",
+   "title": "{\\cite{AGP94,Har08}, in the form of \\cite[Section~1]{Lic22}}",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.41259,
+   "y": 0.52803
+  },
+  {
+   "label": "thm:bincomp",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.46066,
+   "y": 0.50635
+  },
+  {
+   "label": "thm:binlehmer",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.4427,
+   "y": 0.70167
+  },
+  {
+   "label": "thm:cantor",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.87269
+  },
+  {
+   "label": "thm:cantorintro",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.04417,
+   "y": 0.81821
+  },
+  {
+   "label": "thm:carm",
+   "kind": "theorem",
+   "title": "",
+   "conditional": true,
+   "condition_cue": "assumes asymptotic of Proposition~\\ref{prop:pd}",
+   "x": 0.45103,
+   "y": 0.18487
+  },
+  {
+   "label": "thm:closure",
+   "kind": "theorem",
+   "title": "Closure theorem",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.81038
+  },
+  {
+   "label": "thm:companion",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.07572,
+   "y": 0.30415
+  },
+  {
+   "label": "thm:cor",
+   "kind": "theorem",
+   "title": "Cornacchia {\\cite[Theorems~1.1, 1.4, 1.5 and~1.7]{Cor26}}",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.19098,
+   "y": 0.47536
+  },
+  {
+   "label": "thm:countintro",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.25219,
+   "y": 0.55092
+  },
+  {
+   "label": "thm:coverintro",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.46752,
+   "y": 0.59377
+  },
+  {
+   "label": "thm:finite",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.44513,
+   "y": 0.17919
+  },
+  {
+   "label": "thm:ideals",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.44883,
+   "y": 0.25802
+  },
+  {
+   "label": "thm:ladder",
+   "kind": "theorem",
+   "title": "Bhattacharjee's K-deformed ladder",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.62346
+  },
+  {
+   "label": "thm:landscape",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.06854,
+   "y": 0.8444
+  },
+  {
+   "label": "thm:last",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.06654,
+   "y": 0.71296
+  },
+  {
+   "label": "thm:link",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.07299,
+   "y": 0.92169
+  },
+  {
+   "label": "thm:linkintro",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.34486,
+   "y": 0.58279
+  },
+  {
+   "label": "thm:main",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.31192
+  },
+  {
+   "label": "thm:noloc",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.22738,
+   "y": 0.66381
+  },
+  {
+   "label": "thm:onep",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.38977,
+   "y": 0.53159
+  },
+  {
+   "label": "thm:perfect",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.06627,
+   "y": 0.83614
+  },
+  {
+   "label": "thm:prefix",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.06818,
+   "y": 0.72171
+  },
+  {
+   "label": "thm:prescribed",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.2456,
+   "y": 0.33244
+  },
+  {
+   "label": "thm:realize",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.45045,
+   "y": 0.69086
+  },
+  {
+   "label": "thm:sixteen",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.06965,
+   "y": 0.36288
+  },
+  {
+   "label": "thm:size",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.06146,
+   "y": 0.34717
+  },
+  {
+   "label": "thm:small",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.21052,
+   "y": 0.39119
+  },
+  {
+   "label": "thm:smallcomp",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.24455,
+   "y": 0.72294
+  },
+  {
+   "label": "thm:tube",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": 0.0,
+   "y": 0.74808
+  },
+  {
+   "label": "thm:upperintro",
+   "kind": "theorem",
+   "title": "",
+   "conditional": false,
+   "condition_cue": "",
+   "x": -0.0579,
+   "y": 0.69345
+  }
+ ],
+ "edges": [
+  {
+   "source": "cor:charp",
+   "target": "thm:bincomp"
+  },
+  {
+   "source": "cor:charp",
+   "target": "thm:binlehmer"
+  },
+  {
+   "source": "cor:charp",
+   "target": "thm:onep"
+  },
+  {
+   "source": "cor:count",
+   "target": "lc:cor:sixteen"
+  },
+  {
+   "source": "cor:count",
+   "target": "lem:basic"
+  },
+  {
+   "source": "cor:count",
+   "target": "lem:mod3"
+  },
+  {
+   "source": "cor:count",
+   "target": "thm:companion"
+  },
+  {
+   "source": "cor:count",
+   "target": "thm:cor"
+  },
+  {
+   "source": "cor:count",
+   "target": "thm:main"
+  },
+  {
+   "source": "cor:count",
+   "target": "thm:prescribed"
+  },
+  {
+   "source": "cor:count",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "cor:count",
+   "target": "thm:size"
+  },
+  {
+   "source": "cor:count",
+   "target": "thm:small"
+  },
+  {
+   "source": "cor:gear",
+   "target": "prop:walk"
+  },
+  {
+   "source": "cor:gear",
+   "target": "thm:perfect"
+  },
+  {
+   "source": "cor:indep",
+   "target": "lem:basic"
+  },
+  {
+   "source": "cor:indep",
+   "target": "lem:three"
+  },
+  {
+   "source": "cor:indep",
+   "target": "prop:indep"
+  },
+  {
+   "source": "cor:ladder",
+   "target": "l59:thm:seal3"
+  },
+  {
+   "source": "cor:ladder",
+   "target": "thm:ladder"
+  },
+  {
+   "source": "cor:last",
+   "target": "cor:gear"
+  },
+  {
+   "source": "cor:last",
+   "target": "lem:basic"
+  },
+  {
+   "source": "cor:last",
+   "target": "prop:balance"
+  },
+  {
+   "source": "cor:last",
+   "target": "thm:last"
+  },
+  {
+   "source": "cor:last",
+   "target": "thm:prefix"
+  },
+  {
+   "source": "cor:linkpar",
+   "target": "thm:link"
+  },
+  {
+   "source": "cor:prefixcomp",
+   "target": "lem:basic"
+  },
+  {
+   "source": "cor:prefixcomp",
+   "target": "thm:prefix"
+  },
+  {
+   "source": "cor:prefixcomp",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "cor:prefixcomp",
+   "target": "thm:smallcomp"
+  },
+  {
+   "source": "l59:lem:und",
+   "target": "l59:thm:seal"
+  },
+  {
+   "source": "l59:lem:und",
+   "target": "lj:lem:und"
+  },
+  {
+   "source": "l59:lem:und",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "l59:rem:left",
+   "target": "l59:thm:seal"
+  },
+  {
+   "source": "l59:rem:left",
+   "target": "l59:thm:seal2"
+  },
+  {
+   "source": "l59:rem:left",
+   "target": "l59:thm:seal3"
+  },
+  {
+   "source": "l59:rem:left",
+   "target": "lj:rem:tail"
+  },
+  {
+   "source": "l59:rem:left",
+   "target": "lj:thm:seal"
+  },
+  {
+   "source": "l59:thm:seal",
+   "target": "l59:lem:und"
+  },
+  {
+   "source": "l59:thm:seal",
+   "target": "lj:exh"
+  },
+  {
+   "source": "l59:thm:seal",
+   "target": "lj:thm:seal"
+  },
+  {
+   "source": "l59:thm:seal",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "l59:thm:seal2",
+   "target": "l59:thm:seal"
+  },
+  {
+   "source": "l59:thm:seal2",
+   "target": "lj:exh"
+  },
+  {
+   "source": "l59:thm:seal2",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "l59:thm:seal3",
+   "target": "l59:thm:seal"
+  },
+  {
+   "source": "l59:thm:seal3",
+   "target": "l59:thm:seal2"
+  },
+  {
+   "source": "l59:thm:seal3",
+   "target": "lj:exh"
+  },
+  {
+   "source": "l59:thm:seal3",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lbr:lem:dyadic",
+   "target": "le:lock"
+  },
+  {
+   "source": "lbr:lem:dyadic",
+   "target": "lem:mtwo"
+  },
+  {
+   "source": "lc:cor:sixteen",
+   "target": "lc:thm:edge"
+  },
+  {
+   "source": "lc:cor:sixteen",
+   "target": "thm:prefix"
+  },
+  {
+   "source": "lc:cor:step",
+   "target": "lc:lem:sig"
+  },
+  {
+   "source": "lc:cor:step",
+   "target": "lc:prop:law"
+  },
+  {
+   "source": "lc:cor:step",
+   "target": "lj:cor:sixteen"
+  },
+  {
+   "source": "lc:cor:step",
+   "target": "lt:cor:shape"
+  },
+  {
+   "source": "lc:lem:gear",
+   "target": "lem:basic"
+  },
+  {
+   "source": "lc:lem:pair",
+   "target": "thm:perfect"
+  },
+  {
+   "source": "lc:lem:parity",
+   "target": "lem:mtwo"
+  },
+  {
+   "source": "lc:lem:parity",
+   "target": "thm:link"
+  },
+  {
+   "source": "lc:lem:sig",
+   "target": "lem:basic"
+  },
+  {
+   "source": "lc:lem:sig",
+   "target": "prop:balance"
+  },
+  {
+   "source": "lc:lem:sig",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "lc:prop:law",
+   "target": "def:law"
+  },
+  {
+   "source": "lc:prop:law",
+   "target": "lem:basic"
+  },
+  {
+   "source": "lc:prop:law",
+   "target": "prop:balance"
+  },
+  {
+   "source": "lc:prop:least29",
+   "target": "lc:lem:sig"
+  },
+  {
+   "source": "lc:rem:control",
+   "target": "thm:prefix"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "l59:thm:seal"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "l59:thm:seal2"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "l59:thm:seal3"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "lc:lem:gear"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "lc:thm:edge"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "lc:thm:sig"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "le123:thm:E1"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "le123:thm:E3"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "le40:thm:forty"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "lj:thm:seal"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "ls:rem:residual"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "ls:thm:relax"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "lsl:thm:seal"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "lt:thm:seal"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "lu:prop:windows"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "lu:thm:slice"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "lu:thm:upper"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "lw:thm:67"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "lw:thm:tails"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "prop:unbounded"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "thm:countintro"
+  },
+  {
+   "source": "lc:rem:residual",
+   "target": "thm:noloc"
+  },
+  {
+   "source": "lc:rem:spoof",
+   "target": "lc:lem:gear"
+  },
+  {
+   "source": "lc:rem:spoof",
+   "target": "lc:lem:pair"
+  },
+  {
+   "source": "lc:rem:spoof",
+   "target": "ls:rem:residual"
+  },
+  {
+   "source": "lc:rem:spoof",
+   "target": "ls:thm:relax"
+  },
+  {
+   "source": "lc:rem:spoof",
+   "target": "prop:tower"
+  },
+  {
+   "source": "lc:rem:spoof",
+   "target": "prop:walk"
+  },
+  {
+   "source": "lc:rem:spoof",
+   "target": "prop:window"
+  },
+  {
+   "source": "lc:rem:spoof",
+   "target": "rem:countlit"
+  },
+  {
+   "source": "lc:rem:spoof",
+   "target": "thm:landscape"
+  },
+  {
+   "source": "lc:rem:spoof",
+   "target": "thm:link"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lc:lem:gear"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lc:lem:pair"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lc:lem:parity"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lc:lem:sig"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lc:thm:edge"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lc:thm:sig"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lem:basic"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lem:mtwo"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lem:three"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lj:cor:sixteen"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lsl:thm:seal"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lt:thm:seal"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lu:thm:slice"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lu:thm:upper"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "lw:thm:tails"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "prop:balance"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "thm:cantor"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "thm:last"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "thm:link"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "thm:main"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "thm:prefix"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "thm:size"
+  },
+  {
+   "source": "lc:thm:cover",
+   "target": "thm:tube"
+  },
+  {
+   "source": "lc:thm:edge",
+   "target": "cor:gear"
+  },
+  {
+   "source": "lc:thm:edge",
+   "target": "lc:lem:pair"
+  },
+  {
+   "source": "lc:thm:edge",
+   "target": "lc:lem:round"
+  },
+  {
+   "source": "lc:thm:edge",
+   "target": "lem:bb"
+  },
+  {
+   "source": "lc:thm:edge",
+   "target": "prop:walk"
+  },
+  {
+   "source": "lc:thm:edge",
+   "target": "thm:landscape"
+  },
+  {
+   "source": "lc:thm:sig",
+   "target": "lc:lem:sig"
+  },
+  {
+   "source": "lcm:cor:shape",
+   "target": "cor:prefixcomp"
+  },
+  {
+   "source": "lcm:cor:shape",
+   "target": "lc:cor:sixteen"
+  },
+  {
+   "source": "lcm:cor:shape",
+   "target": "lcm:lem:basic"
+  },
+  {
+   "source": "lcm:cor:shape",
+   "target": "lcm:thm:edge"
+  },
+  {
+   "source": "lcm:cor:shape",
+   "target": "lcm:thm:sig"
+  },
+  {
+   "source": "lcm:cor:shape",
+   "target": "lcm:thm:win"
+  },
+  {
+   "source": "lcm:cor:shape",
+   "target": "thm:linkintro"
+  },
+  {
+   "source": "lcm:cor:shape",
+   "target": "thm:prefix"
+  },
+  {
+   "source": "lcm:lem:basic",
+   "target": "lem:basic"
+  },
+  {
+   "source": "lcm:lem:basic",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "lcm:lem:listing",
+   "target": "lc:thm:edge"
+  },
+  {
+   "source": "lcm:lem:listing",
+   "target": "lcm:lem:basic"
+  },
+  {
+   "source": "lcm:lem:listing",
+   "target": "lcm:lem:margin"
+  },
+  {
+   "source": "lcm:lem:margin",
+   "target": "lc:lem:round"
+  },
+  {
+   "source": "lcm:lem:margin",
+   "target": "lem:bb"
+  },
+  {
+   "source": "lcm:lem:parity",
+   "target": "lc:lem:parity"
+  },
+  {
+   "source": "lcm:lem:parity",
+   "target": "lcm:lem:basic"
+  },
+  {
+   "source": "lcm:rem:three",
+   "target": "lcm:thm:edge"
+  },
+  {
+   "source": "lcm:rem:three",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "lcm:rem:three",
+   "target": "thm:smallcomp"
+  },
+  {
+   "source": "lcm:thm:edge",
+   "target": "lcm:lem:listing"
+  },
+  {
+   "source": "lcm:thm:edge",
+   "target": "lcm:lem:pair"
+  },
+  {
+   "source": "lcm:thm:sig",
+   "target": "lc:thm:sig"
+  },
+  {
+   "source": "lcm:thm:sig",
+   "target": "lcm:lem:basic"
+  },
+  {
+   "source": "lcm:thm:sig",
+   "target": "lcm:lem:margin"
+  },
+  {
+   "source": "lcm:thm:win",
+   "target": "lcm:thm:edge"
+  },
+  {
+   "source": "lcm:thm:win",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lcm:thm:win",
+   "target": "lq:walk"
+  },
+  {
+   "source": "lcm:thm:win",
+   "target": "lq:window"
+  },
+  {
+   "source": "lcm:thm:win",
+   "target": "lsl:lem:exh"
+  },
+  {
+   "source": "lco:bigq",
+   "target": "lco:nonorm2"
+  },
+  {
+   "source": "lco:bigq",
+   "target": "thm:bincomp"
+  },
+  {
+   "source": "lco:bigq",
+   "target": "thm:onep"
+  },
+  {
+   "source": "lco:compfq",
+   "target": "lco:bigq"
+  },
+  {
+   "source": "lco:compfq",
+   "target": "lco:jiqin"
+  },
+  {
+   "source": "lco:compfq",
+   "target": "thm:bincomp"
+  },
+  {
+   "source": "lco:compfq",
+   "target": "thm:onep"
+  },
+  {
+   "source": "lco:jiqin",
+   "target": "lco:bigq"
+  },
+  {
+   "source": "lco:jiqin",
+   "target": "lco:nonorm2"
+  },
+  {
+   "source": "lco:jiqin",
+   "target": "lco:size"
+  },
+  {
+   "source": "lco:jiqin",
+   "target": "lem:ibasic"
+  },
+  {
+   "source": "lco:jiqin",
+   "target": "thm:onep"
+  },
+  {
+   "source": "lco:nonorm2",
+   "target": "lco:size"
+  },
+  {
+   "source": "lco:nonorm2",
+   "target": "lem:ibasic"
+  },
+  {
+   "source": "lco:nonorm2",
+   "target": "thm:binlehmer"
+  },
+  {
+   "source": "lco:size",
+   "target": "thm:binlehmer"
+  },
+  {
+   "source": "le123:lem:range",
+   "target": "le123:lem:skip"
+  },
+  {
+   "source": "le123:lem:range",
+   "target": "lo:exhaustive"
+  },
+  {
+   "source": "le123:lem:skip",
+   "target": "lw:lem:exh"
+  },
+  {
+   "source": "le123:rem:checks",
+   "target": "le40:lem:split"
+  },
+  {
+   "source": "le123:rem:checks",
+   "target": "le40:rem:checks"
+  },
+  {
+   "source": "le123:rem:checks",
+   "target": "le40:rem:partial"
+  },
+  {
+   "source": "le123:rem:checks",
+   "target": "le40:thm:forty"
+  },
+  {
+   "source": "le123:rem:left",
+   "target": "le123:thm:E1"
+  },
+  {
+   "source": "le123:rem:left",
+   "target": "le123:thm:E2"
+  },
+  {
+   "source": "le123:rem:left",
+   "target": "le123:thm:E3"
+  },
+  {
+   "source": "le123:rem:left",
+   "target": "lw:rem:cost"
+  },
+  {
+   "source": "le123:rem:left",
+   "target": "lw:thm:67"
+  },
+  {
+   "source": "le123:thm:E1",
+   "target": "le123:thm:E3"
+  },
+  {
+   "source": "le123:thm:E1",
+   "target": "le40:lem:leaf"
+  },
+  {
+   "source": "le123:thm:E1",
+   "target": "le40:lem:split"
+  },
+  {
+   "source": "le123:thm:E1",
+   "target": "lw:lem:exh"
+  },
+  {
+   "source": "le123:thm:E2",
+   "target": "le123:lem:range"
+  },
+  {
+   "source": "le123:thm:E2",
+   "target": "le123:lem:skip"
+  },
+  {
+   "source": "le123:thm:E2",
+   "target": "le123:thm:E3"
+  },
+  {
+   "source": "le123:thm:E2",
+   "target": "le40:lem:leaf"
+  },
+  {
+   "source": "le123:thm:E2",
+   "target": "le40:lem:split"
+  },
+  {
+   "source": "le123:thm:E2",
+   "target": "lw:lem:exh"
+  },
+  {
+   "source": "le123:thm:E3",
+   "target": "le123:lem:range"
+  },
+  {
+   "source": "le123:thm:E3",
+   "target": "le123:lem:skip"
+  },
+  {
+   "source": "le123:thm:E3",
+   "target": "le40:lem:leaf"
+  },
+  {
+   "source": "le123:thm:E3",
+   "target": "le40:rem:partial"
+  },
+  {
+   "source": "le123:thm:E3",
+   "target": "lw:lem:exh"
+  },
+  {
+   "source": "le40:lem:leaf",
+   "target": "lq:walk"
+  },
+  {
+   "source": "le40:rem:checks",
+   "target": "le40:lem:leaf"
+  },
+  {
+   "source": "le40:rem:checks",
+   "target": "lw:lem:exh"
+  },
+  {
+   "source": "le40:rem:checks",
+   "target": "lw:thm:67"
+  },
+  {
+   "source": "le40:rem:partial",
+   "target": "le40:lem:leaf"
+  },
+  {
+   "source": "le40:rem:partial",
+   "target": "le40:lem:split"
+  },
+  {
+   "source": "le40:rem:partial",
+   "target": "lw:rem:cost"
+  },
+  {
+   "source": "le40:thm:forty",
+   "target": "le40:lem:leaf"
+  },
+  {
+   "source": "le40:thm:forty",
+   "target": "lw:lem:exh"
+  },
+  {
+   "source": "le:exhaustive",
+   "target": "le:lock"
+  },
+  {
+   "source": "le:exhaustive",
+   "target": "lo:exhaustive"
+  },
+  {
+   "source": "le:lock",
+   "target": "lq:walk"
+  },
+  {
+   "source": "lem:cutoff",
+   "target": "lem:divisor"
+  },
+  {
+   "source": "lem:cutoff",
+   "target": "lem:rankin"
+  },
+  {
+   "source": "lem:dyadic",
+   "target": "prop:pd"
+  },
+  {
+   "source": "lem:stampred",
+   "target": "lem:bb"
+  },
+  {
+   "source": "lem:three",
+   "target": "lem:basic"
+  },
+  {
+   "source": "lhd:cor:swap",
+   "target": "lhd:pair"
+  },
+  {
+   "source": "lhd:prop:cf",
+   "target": "lhd:pair"
+  },
+  {
+   "source": "lhd:prop:lock",
+   "target": "le:lock"
+  },
+  {
+   "source": "lhd:prop:lock",
+   "target": "lsq:prop:size"
+  },
+  {
+   "source": "lhd:prop:lock",
+   "target": "lz:batch"
+  },
+  {
+   "source": "lhd:prop:lock",
+   "target": "thm:upperintro"
+  },
+  {
+   "source": "lhd:prop:real",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lhd:prop:real",
+   "target": "lsq:cor:nosieve"
+  },
+  {
+   "source": "lhd:rem:density",
+   "target": "lhd:prop:real"
+  },
+  {
+   "source": "lhd:rem:density",
+   "target": "lj:sym"
+  },
+  {
+   "source": "lhd:rem:density",
+   "target": "lo:leafregimes"
+  },
+  {
+   "source": "lhd:rem:mitm",
+   "target": "lhd:cor:swap"
+  },
+  {
+   "source": "lhd:rem:mitm",
+   "target": "lhd:pair"
+  },
+  {
+   "source": "lhd:rem:mitm",
+   "target": "lj:rem:cost:param"
+  },
+  {
+   "source": "lhd:rem:mitm",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lhd:rem:mitm",
+   "target": "lq:window"
+  },
+  {
+   "source": "lhd:rem:mitm",
+   "target": "lw:lem:count"
+  },
+  {
+   "source": "lj:cor:sixteen",
+   "target": "l59:thm:seal"
+  },
+  {
+   "source": "lj:cor:sixteen",
+   "target": "l59:thm:seal2"
+  },
+  {
+   "source": "lj:cor:sixteen",
+   "target": "l59:thm:seal3"
+  },
+  {
+   "source": "lj:cor:sixteen",
+   "target": "le123:thm:E1"
+  },
+  {
+   "source": "lj:cor:sixteen",
+   "target": "le123:thm:E2"
+  },
+  {
+   "source": "lj:cor:sixteen",
+   "target": "le123:thm:E3"
+  },
+  {
+   "source": "lj:cor:sixteen",
+   "target": "le40:thm:forty"
+  },
+  {
+   "source": "lj:cor:sixteen",
+   "target": "lj:thm:seal"
+  },
+  {
+   "source": "lj:cor:sixteen",
+   "target": "lw:cor:windows"
+  },
+  {
+   "source": "lj:cor:sixteen",
+   "target": "lw:thm:67"
+  },
+  {
+   "source": "lj:def:search",
+   "target": "lo:leafregimes"
+  },
+  {
+   "source": "lj:def:search",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lj:def:search",
+   "target": "lw:def:search"
+  },
+  {
+   "source": "lj:exh",
+   "target": "lj:lem:sieve"
+  },
+  {
+   "source": "lj:exh",
+   "target": "lo:leafregimes"
+  },
+  {
+   "source": "lj:exh",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lj:exh",
+   "target": "lw:lem:exh"
+  },
+  {
+   "source": "lj:fixedK",
+   "target": "lj:sym"
+  },
+  {
+   "source": "lj:fixedK",
+   "target": "lo:leafregimes"
+  },
+  {
+   "source": "lj:lem:sieve",
+   "target": "lo:leafregimes"
+  },
+  {
+   "source": "lj:lem:und",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lj:param",
+   "target": "lj:sym"
+  },
+  {
+   "source": "lj:param",
+   "target": "lq:walk"
+  },
+  {
+   "source": "lj:rem:cost:param",
+   "target": "lj:param"
+  },
+  {
+   "source": "lj:rem:cost:param",
+   "target": "lj:sym"
+  },
+  {
+   "source": "lj:rem:lenstra",
+   "target": "lj:sym"
+  },
+  {
+   "source": "lj:rem:lenstra",
+   "target": "ls:prop:lenstra"
+  },
+  {
+   "source": "lj:rem:lenstra",
+   "target": "lw:rem:cost"
+  },
+  {
+   "source": "lj:rem:speed",
+   "target": "lj:rem:lenstra"
+  },
+  {
+   "source": "lj:rem:speed",
+   "target": "lo:leafregimes"
+  },
+  {
+   "source": "lj:rem:tail",
+   "target": "l59:thm:seal"
+  },
+  {
+   "source": "lj:rem:tail",
+   "target": "l59:thm:seal2"
+  },
+  {
+   "source": "lj:rem:tail",
+   "target": "l59:thm:seal3"
+  },
+  {
+   "source": "lj:rem:tail",
+   "target": "lj:rem:cost:param"
+  },
+  {
+   "source": "lj:rem:tail",
+   "target": "lj:rem:lenstra"
+  },
+  {
+   "source": "lj:rem:tail",
+   "target": "lj:rem:speed"
+  },
+  {
+   "source": "lj:rem:tail",
+   "target": "lj:thm:seal"
+  },
+  {
+   "source": "lj:rem:tail",
+   "target": "lw:lem:count"
+  },
+  {
+   "source": "lj:rem:tail",
+   "target": "lw:rem:cost"
+  },
+  {
+   "source": "lj:sym",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lj:sym",
+   "target": "lq:walk"
+  },
+  {
+   "source": "lj:thm:seal",
+   "target": "lj:exh"
+  },
+  {
+   "source": "lj:thm:seal",
+   "target": "lj:lem:und"
+  },
+  {
+   "source": "lj:thm:seal",
+   "target": "lo:leafregimes"
+  },
+  {
+   "source": "lj:thm:seal",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lj:thm:seal",
+   "target": "lw:lem:exh"
+  },
+  {
+   "source": "lm:cor:rigid",
+   "target": "lm:lem:div"
+  },
+  {
+   "source": "lm:cor:rigid",
+   "target": "lm:lem:prod"
+  },
+  {
+   "source": "lm:cor:rigid",
+   "target": "lm:thm:sep"
+  },
+  {
+   "source": "lm:cor:rigid",
+   "target": "thm:perfect"
+  },
+  {
+   "source": "lm:cor:rigid",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "lm:cor:search",
+   "target": "lm:thm:sep"
+  },
+  {
+   "source": "lm:cor:search",
+   "target": "thm:perfect"
+  },
+  {
+   "source": "lm:prop:asym",
+   "target": "thm:cantor"
+  },
+  {
+   "source": "lm:prop:asym",
+   "target": "thm:landscape"
+  },
+  {
+   "source": "lm:prop:cube",
+   "target": "lm:prop:forms"
+  },
+  {
+   "source": "lm:prop:forms",
+   "target": "thm:perfect"
+  },
+  {
+   "source": "lm:prop:neigh",
+   "target": "lm:thm:sep"
+  },
+  {
+   "source": "lm:prop:nomono",
+   "target": "thm:landscape"
+  },
+  {
+   "source": "lm:rem:fermat",
+   "target": "lm:cor:rigid"
+  },
+  {
+   "source": "lm:rem:fermat",
+   "target": "lm:lem:div"
+  },
+  {
+   "source": "lm:rem:fermat",
+   "target": "thm:perfect"
+  },
+  {
+   "source": "lm:rem:onesided",
+   "target": "cor:prefixcomp"
+  },
+  {
+   "source": "lm:rem:onesided",
+   "target": "lc:thm:cover"
+  },
+  {
+   "source": "lm:rem:onesided",
+   "target": "lm:cor:search"
+  },
+  {
+   "source": "lm:rem:onesided",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "lm:rem:onesided",
+   "target": "thm:smallcomp"
+  },
+  {
+   "source": "lm:thm:link",
+   "target": "lc:lem:parity"
+  },
+  {
+   "source": "lm:thm:link",
+   "target": "thm:link"
+  },
+  {
+   "source": "lm:thm:sep",
+   "target": "thm:perfect"
+  },
+  {
+   "source": "lo:exhaustive",
+   "target": "lo:leafregimes"
+  },
+  {
+   "source": "lo:exhaustive",
+   "target": "lo:regimes"
+  },
+  {
+   "source": "lo:exhaustive",
+   "target": "lq:exhaustive"
+  },
+  {
+   "source": "lo:exhaustive",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lo:exhaustive",
+   "target": "lq:size"
+  },
+  {
+   "source": "lo:exhaustive",
+   "target": "lq:window"
+  },
+  {
+   "source": "lo:leafregimes",
+   "target": "lo:regimes"
+  },
+  {
+   "source": "lo:leafregimes",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lo:recheck",
+   "target": "lo:exhaustive"
+  },
+  {
+   "source": "lo:recheck",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lo:recheck",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "lo:regimes",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lo:regimes",
+   "target": "lq:walk"
+  },
+  {
+   "source": "lq:exhaustive",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lq:exhaustive",
+   "target": "lq:size"
+  },
+  {
+   "source": "lq:exhaustive",
+   "target": "lq:skip"
+  },
+  {
+   "source": "lq:exhaustive",
+   "target": "lq:window"
+  },
+  {
+   "source": "lq:leaf",
+   "target": "lq:size"
+  },
+  {
+   "source": "lq:leaf",
+   "target": "lq:walk"
+  },
+  {
+   "source": "lq:rem:limits",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lq:rem:limits",
+   "target": "lsl:rem:degenerate"
+  },
+  {
+   "source": "lq:rem:limits",
+   "target": "thm:cantorintro"
+  },
+  {
+   "source": "lq:size",
+   "target": "lq:walk"
+  },
+  {
+   "source": "lq:size",
+   "target": "lq:window"
+  },
+  {
+   "source": "lq:size",
+   "target": "thm:landscape"
+  },
+  {
+   "source": "lq:skip",
+   "target": "lq:size"
+  },
+  {
+   "source": "lq:walk",
+   "target": "thm:perfect"
+  },
+  {
+   "source": "ls:lem:walk",
+   "target": "lq:walk"
+  },
+  {
+   "source": "ls:lem:walk",
+   "target": "ls:def:relax"
+  },
+  {
+   "source": "ls:lem:window",
+   "target": "ls:def:relax"
+  },
+  {
+   "source": "ls:prop:exh",
+   "target": "lq:exhaustive"
+  },
+  {
+   "source": "ls:prop:exh",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "ls:prop:exh",
+   "target": "lq:walk"
+  },
+  {
+   "source": "ls:prop:exh",
+   "target": "lq:window"
+  },
+  {
+   "source": "ls:prop:exh",
+   "target": "ls:lem:walk"
+  },
+  {
+   "source": "ls:prop:exh",
+   "target": "ls:lem:window"
+  },
+  {
+   "source": "ls:prop:lenstra",
+   "target": "ls:def:relax"
+  },
+  {
+   "source": "ls:prop:lenstra",
+   "target": "ls:lem:walk"
+  },
+  {
+   "source": "ls:prop:lenstra",
+   "target": "prop:walk"
+  },
+  {
+   "source": "ls:rem:MS",
+   "target": "ls:lem:auto"
+  },
+  {
+   "source": "ls:rem:MS",
+   "target": "ls:thm:relax"
+  },
+  {
+   "source": "ls:rem:heur",
+   "target": "ls:thm:relax"
+  },
+  {
+   "source": "ls:rem:residual",
+   "target": "lc:rem:residual"
+  },
+  {
+   "source": "ls:rem:residual",
+   "target": "lc:thm:cover"
+  },
+  {
+   "source": "ls:rem:residual",
+   "target": "ls:def:relax"
+  },
+  {
+   "source": "ls:rem:residual",
+   "target": "ls:thm:relax"
+  },
+  {
+   "source": "ls:rem:residual",
+   "target": "prop:unbounded"
+  },
+  {
+   "source": "ls:rem:residual",
+   "target": "prop:walk"
+  },
+  {
+   "source": "ls:rem:residual",
+   "target": "thm:noloc"
+  },
+  {
+   "source": "ls:thm:relax",
+   "target": "ls:prop:exh"
+  },
+  {
+   "source": "lsl:cor:shape",
+   "target": "lc:thm:edge"
+  },
+  {
+   "source": "lsl:cor:shape",
+   "target": "lsl:thm:seal"
+  },
+  {
+   "source": "lsl:cor:shape",
+   "target": "lw:thm:tails"
+  },
+  {
+   "source": "lsl:cor:sixteen",
+   "target": "lc:cor:sixteen"
+  },
+  {
+   "source": "lsl:cor:sixteen",
+   "target": "lsl:lem:exh"
+  },
+  {
+   "source": "lsl:cor:sixteen",
+   "target": "lw:thm:tails"
+  },
+  {
+   "source": "lsl:def:search",
+   "target": "lc:def:sig"
+  },
+  {
+   "source": "lsl:lem:exh",
+   "target": "lem:basic"
+  },
+  {
+   "source": "lsl:lem:exh",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lsl:lem:exh",
+   "target": "lq:walk"
+  },
+  {
+   "source": "lsl:lem:exh",
+   "target": "lq:window"
+  },
+  {
+   "source": "lsl:rem:degenerate",
+   "target": "lj:param"
+  },
+  {
+   "source": "lsl:rem:degenerate",
+   "target": "lj:rem:cost:param"
+  },
+  {
+   "source": "lsl:rem:degenerate",
+   "target": "lq:rem:limits"
+  },
+  {
+   "source": "lsl:rem:degenerate",
+   "target": "lw:lem:count"
+  },
+  {
+   "source": "lsl:thm:seal",
+   "target": "lsl:lem:exh"
+  },
+  {
+   "source": "lsq:cor:nosieve",
+   "target": "lsq:cong"
+  },
+  {
+   "source": "lsq:cor:nosieve",
+   "target": "lsq:thm:local"
+  },
+  {
+   "source": "lsq:prop:shells",
+   "target": "l59:thm:seal"
+  },
+  {
+   "source": "lsq:prop:size",
+   "target": "lq:size"
+  },
+  {
+   "source": "lsq:rem:verdict",
+   "target": "lj:rem:tail"
+  },
+  {
+   "source": "lsq:rem:verdict",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lsq:rem:verdict",
+   "target": "lsq:prop:shells"
+  },
+  {
+   "source": "lsq:rem:verdict",
+   "target": "lsq:prop:size"
+  },
+  {
+   "source": "lsq:rem:verdict",
+   "target": "lsq:sym"
+  },
+  {
+   "source": "lsq:rem:verdict",
+   "target": "lsq:thm:local"
+  },
+  {
+   "source": "lsq:thm:local",
+   "target": "lsq:sym"
+  },
+  {
+   "source": "lt:cor:shape",
+   "target": "lc:thm:edge"
+  },
+  {
+   "source": "lt:cor:shape",
+   "target": "lc:thm:sig"
+  },
+  {
+   "source": "lt:cor:shape",
+   "target": "lsl:thm:seal"
+  },
+  {
+   "source": "lt:cor:shape",
+   "target": "lt:thm:seal"
+  },
+  {
+   "source": "lt:cor:shape",
+   "target": "lw:thm:tails"
+  },
+  {
+   "source": "lt:lem:exh",
+   "target": "lo:exhaustive"
+  },
+  {
+   "source": "lt:lem:exh",
+   "target": "lsl:def:search"
+  },
+  {
+   "source": "lt:lem:exh",
+   "target": "lsl:lem:exh"
+  },
+  {
+   "source": "lt:rem:limits",
+   "target": "lsl:cor:shape"
+  },
+  {
+   "source": "lt:rem:limits",
+   "target": "lsl:rem:degenerate"
+  },
+  {
+   "source": "lt:thm:seal",
+   "target": "lt:lem:exh"
+  },
+  {
+   "source": "lu:lem:prod",
+   "target": "lu:lem:major"
+  },
+  {
+   "source": "lu:lem:prune",
+   "target": "lu:thm:upper"
+  },
+  {
+   "source": "lu:prop:search",
+   "target": "lu:lem:prune"
+  },
+  {
+   "source": "lu:prop:windows",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "lu:rem:sharp",
+   "target": "lu:lem:prod"
+  },
+  {
+   "source": "lu:rem:sharp",
+   "target": "lu:thm:slice"
+  },
+  {
+   "source": "lu:rem:sharp",
+   "target": "lu:thm:upper"
+  },
+  {
+   "source": "lu:thm:slice",
+   "target": "lu:prop:search"
+  },
+  {
+   "source": "lw:cor:windows",
+   "target": "lsl:cor:sixteen"
+  },
+  {
+   "source": "lw:cor:windows",
+   "target": "lsl:thm:seal"
+  },
+  {
+   "source": "lw:cor:windows",
+   "target": "lw:thm:tails"
+  },
+  {
+   "source": "lw:def:search",
+   "target": "lsl:def:search"
+  },
+  {
+   "source": "lw:lem:count",
+   "target": "lq:walk"
+  },
+  {
+   "source": "lw:lem:count",
+   "target": "lq:window"
+  },
+  {
+   "source": "lw:lem:exh",
+   "target": "lo:exhaustive"
+  },
+  {
+   "source": "lw:lem:exh",
+   "target": "lq:walk"
+  },
+  {
+   "source": "lw:lem:exh",
+   "target": "lq:window"
+  },
+  {
+   "source": "lw:lem:exh",
+   "target": "lsl:lem:exh"
+  },
+  {
+   "source": "lw:rem:cost",
+   "target": "lw:lem:count"
+  },
+  {
+   "source": "lw:rem:cost",
+   "target": "lw:thm:67"
+  },
+  {
+   "source": "lw:thm:67",
+   "target": "lw:lem:exh"
+  },
+  {
+   "source": "lw:thm:tails",
+   "target": "lw:lem:exh"
+  },
+  {
+   "source": "lz:batch",
+   "target": "le:lock"
+  },
+  {
+   "source": "lz:cost",
+   "target": "lsl:rem:degenerate"
+  },
+  {
+   "source": "lz:cost",
+   "target": "lz:euler"
+  },
+  {
+   "source": "lz:cost",
+   "target": "lz:exhaustive"
+  },
+  {
+   "source": "lz:euler",
+   "target": "le:lock"
+  },
+  {
+   "source": "lz:exhaustive",
+   "target": "le:exhaustive"
+  },
+  {
+   "source": "lz:exhaustive",
+   "target": "le:lock"
+  },
+  {
+   "source": "lz:exhaustive",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "lz:exhaustive",
+   "target": "lz:batch"
+  },
+  {
+   "source": "lz:exhaustive",
+   "target": "lz:euler"
+  },
+  {
+   "source": "lz:exhaustive",
+   "target": "lz:gallop"
+  },
+  {
+   "source": "prop:balance",
+   "target": "lem:basic"
+  },
+  {
+   "source": "prop:balance",
+   "target": "lem:three"
+  },
+  {
+   "source": "prop:balance",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "prop:euler",
+   "target": "lem:basic"
+  },
+  {
+   "source": "prop:pd",
+   "target": "thm:carm"
+  },
+  {
+   "source": "prop:step",
+   "target": "lem:ibasic"
+  },
+  {
+   "source": "prop:unbounded",
+   "target": "prop:indep"
+  },
+  {
+   "source": "prop:walk",
+   "target": "lem:basic"
+  },
+  {
+   "source": "prop:walk",
+   "target": "prop:balance"
+  },
+  {
+   "source": "prop:window",
+   "target": "prop:walk"
+  },
+  {
+   "source": "rem:countlit",
+   "target": "cor:count"
+  },
+  {
+   "source": "rem:countlit",
+   "target": "ls:rem:MS"
+  },
+  {
+   "source": "rem:countlit",
+   "target": "ls:thm:relax"
+  },
+  {
+   "source": "rem:remaining",
+   "target": "lc:cor:sixteen"
+  },
+  {
+   "source": "rem:remaining",
+   "target": "lj:cor:sixteen"
+  },
+  {
+   "source": "rem:remaining",
+   "target": "lsl:rem:degenerate"
+  },
+  {
+   "source": "rem:remaining",
+   "target": "prop:unbounded"
+  },
+  {
+   "source": "rem:remaining",
+   "target": "thm:companion"
+  },
+  {
+   "source": "rem:remaining",
+   "target": "thm:main"
+  },
+  {
+   "source": "rem:remaining",
+   "target": "thm:prefix"
+  },
+  {
+   "source": "rem:remaining",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "thm:bincomp",
+   "target": "thm:onep"
+  },
+  {
+   "source": "thm:cantor",
+   "target": "lem:basic"
+  },
+  {
+   "source": "thm:cantor",
+   "target": "prop:balance"
+  },
+  {
+   "source": "thm:cantor",
+   "target": "thm:cantorintro"
+  },
+  {
+   "source": "thm:cantor",
+   "target": "thm:landscape"
+  },
+  {
+   "source": "thm:cantor",
+   "target": "thm:perfect"
+  },
+  {
+   "source": "thm:cantor",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "thm:cantor",
+   "target": "thm:tube"
+  },
+  {
+   "source": "thm:carm",
+   "target": "lem:dyadic"
+  },
+  {
+   "source": "thm:carm",
+   "target": "prop:pd"
+  },
+  {
+   "source": "thm:carm",
+   "target": "thm:agp"
+  },
+  {
+   "source": "thm:closure",
+   "target": "thm:cantor"
+  },
+  {
+   "source": "thm:closure",
+   "target": "thm:companion"
+  },
+  {
+   "source": "thm:closure",
+   "target": "thm:main"
+  },
+  {
+   "source": "thm:closure",
+   "target": "thm:prefix"
+  },
+  {
+   "source": "thm:closure",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "thm:closure",
+   "target": "thm:tube"
+  },
+  {
+   "source": "thm:cor",
+   "target": "lem:mod3"
+  },
+  {
+   "source": "thm:finite",
+   "target": "lem:Cj"
+  },
+  {
+   "source": "thm:finite",
+   "target": "prop:step"
+  },
+  {
+   "source": "thm:ideals",
+   "target": "thm:binlehmer"
+  },
+  {
+   "source": "thm:ladder",
+   "target": "prop:walk"
+  },
+  {
+   "source": "thm:landscape",
+   "target": "lem:bb"
+  },
+  {
+   "source": "thm:landscape",
+   "target": "lq:exhaustive"
+  },
+  {
+   "source": "thm:landscape",
+   "target": "lq:leaf"
+  },
+  {
+   "source": "thm:landscape",
+   "target": "lq:walk"
+  },
+  {
+   "source": "thm:landscape",
+   "target": "lq:window"
+  },
+  {
+   "source": "thm:landscape",
+   "target": "thm:perfect"
+  },
+  {
+   "source": "thm:last",
+   "target": "cor:gear"
+  },
+  {
+   "source": "thm:last",
+   "target": "lem:basic"
+  },
+  {
+   "source": "thm:last",
+   "target": "prop:balance"
+  },
+  {
+   "source": "thm:last",
+   "target": "prop:walk"
+  },
+  {
+   "source": "thm:last",
+   "target": "thm:perfect"
+  },
+  {
+   "source": "thm:link",
+   "target": "lem:basic"
+  },
+  {
+   "source": "thm:link",
+   "target": "prop:balance"
+  },
+  {
+   "source": "thm:linkintro",
+   "target": "thm:small"
+  },
+  {
+   "source": "thm:main",
+   "target": "cor:indep"
+  },
+  {
+   "source": "thm:main",
+   "target": "thm:companion"
+  },
+  {
+   "source": "thm:noloc",
+   "target": "cor:gear"
+  },
+  {
+   "source": "thm:noloc",
+   "target": "prop:balance"
+  },
+  {
+   "source": "thm:prefix",
+   "target": "lem:basic"
+  },
+  {
+   "source": "thm:prefix",
+   "target": "lem:bb"
+  },
+  {
+   "source": "thm:prefix",
+   "target": "prop:balance"
+  },
+  {
+   "source": "thm:sixteen",
+   "target": "lq:exhaustive"
+  },
+  {
+   "source": "thm:sixteen",
+   "target": "lz:exhaustive"
+  },
+  {
+   "source": "thm:size",
+   "target": "lem:three"
+  },
+  {
+   "source": "thm:size",
+   "target": "thm:main"
+  },
+  {
+   "source": "thm:smallcomp",
+   "target": "thm:prefix"
+  },
+  {
+   "source": "thm:smallcomp",
+   "target": "thm:small"
+  },
+  {
+   "source": "thm:tube",
+   "target": "lem:mtwo"
+  },
+  {
+   "source": "thm:tube",
+   "target": "prop:balance"
+  },
+  {
+   "source": "thm:tube",
+   "target": "prop:euler"
+  },
+  {
+   "source": "thm:tube",
+   "target": "prop:walk"
+  },
+  {
+   "source": "thm:tube",
+   "target": "thm:companion"
+  },
+  {
+   "source": "thm:tube",
+   "target": "thm:main"
+  },
+  {
+   "source": "thm:tube",
+   "target": "thm:prefix"
+  },
+  {
+   "source": "thm:tube",
+   "target": "thm:sixteen"
+  },
+  {
+   "source": "thm:tube",
+   "target": "thm:size"
+  },
+  {
+   "source": "thm:tube",
+   "target": "thm:upperintro"
+  }
+ ],
+ "citations": [
+  {
+   "source": "cor:count",
+   "key": "Cor26"
+  },
+  {
+   "source": "cor:linkpar",
+   "key": "Apo76"
+  },
+  {
+   "source": "lc:rem:residual",
+   "key": "BZ19"
+  },
+  {
+   "source": "lc:thm:cover",
+   "key": "BZ19"
+  },
+  {
+   "source": "lco:gom",
+   "key": "Ban86"
+  },
+  {
+   "source": "lco:gom",
+   "key": "LN97"
+  },
+  {
+   "source": "lco:gom",
+   "key": "Zsi92"
+  },
+  {
+   "source": "lco:jiqin",
+   "key": "JiQin17"
+  },
+  {
+   "source": "lco:jiqin",
+   "key": "LN97"
+  },
+  {
+   "source": "lco:size",
+   "key": "Ban86"
+  },
+  {
+   "source": "lco:size",
+   "key": "Zsi92"
+  },
+  {
+   "source": "le:exhaustive",
+   "key": "SW17"
+  },
+  {
+   "source": "lem:LP",
+   "key": "Cor26"
+  },
+  {
+   "source": "lem:LP",
+   "key": "LP11"
+  },
+  {
+   "source": "lj:lem:und",
+   "key": "PARI"
+  },
+  {
+   "source": "ls:prop:lenstra",
+   "key": "CHN08"
+  },
+  {
+   "source": "ls:prop:lenstra",
+   "key": "Len84"
+  },
+  {
+   "source": "ls:rem:MS",
+   "key": "ADG22"
+  },
+  {
+   "source": "ls:rem:MS",
+   "key": "MS24"
+  },
+  {
+   "source": "prop:pd",
+   "key": "OAIpd"
+  },
+  {
+   "source": "prop:unbounded",
+   "key": "Erd61"
+  },
+  {
+   "source": "rem:countlit",
+   "key": "Bha26fermat"
+  },
+  {
+   "source": "rem:countlit",
+   "key": "Cor26"
+  },
+  {
+   "source": "rem:countlit",
+   "key": "MS24"
+  },
+  {
+   "source": "rem:countlit",
+   "key": "Pol26"
+  },
+  {
+   "source": "rem:countlit",
+   "key": "Yam23"
+  },
+  {
+   "source": "rem:norman",
+   "key": "AAI09"
+  },
+  {
+   "source": "rem:norman",
+   "key": "Nor21"
+  },
+  {
+   "source": "rem:remaining",
+   "key": "BB26rh"
+  },
+  {
+   "source": "rem:remaining",
+   "key": "Gol55"
+  },
+  {
+   "source": "rem:remaining",
+   "key": "Mei74"
+  },
+  {
+   "source": "thm:agp",
+   "key": "AGP94"
+  },
+  {
+   "source": "thm:agp",
+   "key": "Har08"
+  },
+  {
+   "source": "thm:agp",
+   "key": "Lic22"
+  },
+  {
+   "source": "thm:carm",
+   "key": "Lic22"
+  },
+  {
+   "source": "thm:cor",
+   "key": "Cor26"
+  },
+  {
+   "source": "thm:landscape",
+   "key": "PARI"
+  },
+  {
+   "source": "thm:noloc",
+   "key": "Apo76"
+  },
+  {
+   "source": "thm:perfect",
+   "key": "KLS01"
+  },
+  {
+   "source": "thm:realize",
+   "key": "Lan94"
+  },
+  {
+   "source": "thm:realize",
+   "key": "Neu99"
+  },
+  {
+   "source": "thm:tube",
+   "key": "BZ19"
+  },
+  {
+   "source": "thm:tube",
+   "key": "LP11"
+  }
+ ],
+ "trunk": [
+  "lc:thm:cover",
+  "thm:cantor",
+  "thm:closure",
+  "thm:tube",
+  "prop:walk",
+  "thm:ladder",
+  "cor:ladder",
+  "l59:thm:seal3",
+  "lj:cor:sixteen",
+  "rem:remaining",
+  "thm:main",
+  "cor:indep",
+  "lem:three",
+  "lem:basic"
+ ],
+ "closure_points": [
+  {
+   "label": "lc:thm:cover",
+   "name": "Bhattacharjee's Lehmer covering theorem: 82 windows",
+   "conditional": false,
+   "on_trunk": true
+  },
+  {
+   "label": "thm:closure",
+   "name": "Closure theorem",
+   "conditional": false,
+   "on_trunk": true
+  },
+  {
+   "label": "thm:ladder",
+   "name": "Bhattacharjee's K-deformed ladder",
+   "conditional": false,
+   "on_trunk": true
+  },
+  {
+   "label": "cor:ladder",
+   "name": "One window for every length and every block",
+   "conditional": false,
+   "on_trunk": true
+  },
+  {
+   "label": "thm:last",
+   "name": "The last step of the walk",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "cor:last",
+   "name": "Lehmer for quotient 2 ⇔ no admissible balance",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "thm:tube",
+   "name": "Bhattacharjee's tube: sealed to fifteen factors",
+   "conditional": false,
+   "on_trunk": true
+  },
+  {
+   "label": "thm:cantor",
+   "name": "The Cantor limit of the balance",
+   "conditional": false,
+   "on_trunk": true
+  },
+  {
+   "label": "prop:balance",
+   "name": "Bhattacharjee's Boolean balance",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "prop:walk",
+   "name": "The balance walk",
+   "conditional": false,
+   "on_trunk": true
+  },
+  {
+   "label": "cor:gear",
+   "name": "The gear at every prime",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "thm:main",
+   "name": "ω(n) > 10^10 or ≥ 24001",
+   "conditional": false,
+   "on_trunk": true
+  },
+  {
+   "label": "thm:size",
+   "name": "n > 10^118990 when M ≥ 3",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "thm:sixteen",
+   "name": "ω(n) ≥ 16 and n > 10^48",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "lu:thm:upper",
+   "name": "The upper bound n < 2^(2^k)",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "l59:thm:seal3",
+   "name": "Blocks 18–125 sealed: 238 beginnings left",
+   "conditional": false,
+   "on_trunk": true
+  },
+  {
+   "label": "lc:thm:sig",
+   "name": "Thresholds for all 80 signatures",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "lc:thm:edge",
+   "name": "Sealed window edges",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "thm:prefix",
+   "name": "Small prime factors force long solutions",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "thm:link",
+   "name": "Linking relations",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "thm:landscape",
+   "name": "The balance landscape at fifteen factors",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "lm:thm:sep",
+   "name": "Bhattacharjee's mirror separation",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "lcm:thm:win",
+   "name": "Bhattacharjee's companion covering",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "thm:companion",
+   "name": "The companion problem",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "thm:finite",
+   "name": "A uniform bound for ideals",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "cor:charp",
+   "name": "Positive characteristic: complete classification",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "lco:bigq",
+   "name": "No solutions over F_q, q ≥ 4",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "thm:binlehmer",
+   "name": "Multisets of powers of 2",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "thm:ideals",
+   "name": "Ideals of number fields",
+   "conditional": false,
+   "on_trunk": false
+  },
+  {
+   "label": "thm:carm",
+   "name": "Carmichael numbers, granting the asymptotic",
+   "conditional": true,
+   "on_trunk": false
+  },
+  {
+   "label": "thm:countintro",
+   "name": "Counting solutions",
+   "conditional": false,
+   "on_trunk": false
+  }
+ ],
+ "seed": 20261223
+}
