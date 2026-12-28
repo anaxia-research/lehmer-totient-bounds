@@ -20,6 +20,17 @@ twelve smallest primes form one of `238` explicit sets beginning with `5, 7, 13,
 programs, logs and certificates are in the paper's Supplementary Files. The files below check the exact
 arithmetic used in the proofs.
 
+## Closure map
+
+![Closure map of the paper](closure-map/lehmer-closure-map.png)
+
+The dependency graph of the paper: `222` results, `510` dependencies, `30` cited works and `31` closure
+points. The trunk runs from Bhattacharjee's Lehmer covering theorem through the Cantor limit, the closure
+theorem, Bhattacharjee's tube, the balance walk and Bhattacharjee's K-deformed ladder to the sealed blocks
+and the main bounds, and down to the foundations. Every closure point assumes no named condition except the
+Carmichael bound, which uses an announced asymptotic (cyan). The graph itself is in
+[`closure-map/closure_map_graph.json`](closure-map/closure_map_graph.json).
+
 | Lean theorem | Content |
 |---|---|
 | `six_primes_below_two`, `seven_primes_totient` | the six smallest primes from `5` on have `∏ p/(p-1) < 2`, so seven are needed and `φ(n) > 10^6` |
