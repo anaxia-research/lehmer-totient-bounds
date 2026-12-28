@@ -1,16 +1,24 @@
 # lehmer-totient-bounds
 
 Lean 4 formalization accompanying the paper
-*Proof of Lehmer's Totient Problem in Positive Characteristic, with Prime-Factor Bounds for Integers*
-by Deep Bhattacharjee, Ushashi Bhattacharya and Catherine Demetriades (Preprints 202612.1563, version 2,
-18 December 2026; version 1 was titled *Lehmer's Totient Problem for Integers and Ideals*).
+*Lehmer's Totient Problem and Its Closure Ladder*
+by Deep Bhattacharjee, Ushashi Bhattacharya and Catherine Demetriades (version 3 of Preprints 202612.1563,
+28 December 2026). Version 2 (18 December 2026) was titled *Proof of Lehmer's Totient Problem in Positive
+Characteristic, with Prime-Factor Bounds for Integers*, and version 1 *Lehmer's Totient Problem for Integers
+and Ideals*.
 
 A composite `n` with `φ(n) ∣ n - 1` would be odd, squarefree, and its prime factors would form an
 independent set of primes (none divides another minus one). The paper proves that such an `n` has more
 than `10^10` prime factors when `3 ∣ n`, and at least `24001` when `(n-1)/φ(n) ≥ 3`, with the same
 bounds for `φ(n) ∣ n + 1`. For ideals of Dedekind domains it bounds the solutions uniformly and
-classifies them completely in every positive characteristic. The files below check the exact arithmetic
-used in those proofs.
+classifies them completely in every positive characteristic. In the remaining case `n - 1 = 2φ(n)` a
+solution has `k ≥ 16` prime factors and `10^48 < n < 2^(2^k)`. Bhattacharjee's K-deformed ladder writes a
+solution as `k` steps `p/(p-1)` climbing to `2n/(n-1)`, with one window for every rung and every `k`, and
+closes exactly at a solution; every solution lies in one of `82` windows, each closed below an explicit
+number of prime factors. For sixteen prime factors, blocks `18`–`90` of the search are sealed, and the
+twelve smallest primes form one of `354` explicit sets beginning with `5, 7, 13, 17, 19, 23, 37, 59`; the
+programs, logs and certificates are in the paper's Supplementary Files. The files below check the exact
+arithmetic used in the proofs.
 
 | Lean theorem | Content |
 |---|---|
