@@ -7,6 +7,10 @@ by Deep Bhattacharjee, Ushashi Bhattacharya and Catherine Demetriades (version 3
 Characteristic, with Prime-Factor Bounds for Integers*, and version 1 *Lehmer's Totient Problem for Integers
 and Ideals*.
 
+The paper is published on alphaXiv (29 December 2026):
+[alphaxiv.org/abs/2612.lehmers-totient-problem-closure-ladder](https://www.alphaxiv.org/abs/2612.lehmers-totient-problem-closure-ladder),
+doi:[10.83249/8dpw-q370](https://doi.org/10.83249/8dpw-q370).
+
 A composite `n` with `φ(n) ∣ n - 1` would be odd, squarefree, and its prime factors would form an
 independent set of primes (none divides another minus one). The paper proves that such an `n` has more
 than `10^10` prime factors when `3 ∣ n`, and at least `24001` when `(n-1)/φ(n) ≥ 3`, with the same
